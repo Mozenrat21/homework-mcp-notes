@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "notes-mcp-server": {
+      "command": "X:\\dev\\AI engineering\\lesson-16-mcp-notes\\.venv\\Scripts\\python.exe",
+      "args": [
+        "X:\\dev\\AI engineering\\lesson-16-mcp-notes\\server.py"
+      ]
+    }
+  }
+}
